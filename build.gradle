@@ -1,0 +1,7 @@
+plugins { id "com.android.application" }
+android {
+  namespace "com.naim.ghontalock"
+  compileSdk 35
+  defaultConfig { applicationId "com.naim.ghontalock"; minSdk 28; targetSdk 35; versionCode 1; versionName "1.0" }
+  compileOptions { encoding "UTF-8"; sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
